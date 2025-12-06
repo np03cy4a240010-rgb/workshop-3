@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: url('https://wallpapers.com/images/featured-full/movie-9pvmdtvz4cb0xl37.jpg') no-repeat center/cover fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    color: #fff;
+    min-height: 100vh;
+}
+
+h1, h2, h3 {
+    text-shadow: 2px 2px 6px black;
+    margin-bottom: 15px;
+}
+
+h1 {
+    text-shadow: 4px 4px 12px black;
+}
+
+form, #search-input, .movie-item {
+    border-radius: 15px;
+    box-shadow: 0 6px 18px black;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 380px;
+    padding: 25px;
+    background: #000;
+    margin-bottom: 30px;
+}
+
+form input, #search-input {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid black;
+    outline: none;
+    background: lightgray;
+    color: #333;
+}
+
+form button {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: red;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+form button:hover {
+    transform: scale(1.05);
+}
+
+#search-input {
+    margin: 25px 0;
+}
+
+#movie-list {
+    width: 380px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.movie-item {
+    display: flex;
+    justify-content: space-between;     
+    align-items: center;
+    padding: 20px;
+    background: #000;
+    transition: 0.2s;
+}
+
+.movie-item:hover {
+    transform: translateY(-5px);
+}
+
+.movie-item p {
+    flex: 1;
+    font-weight: 500;
+}
+
+.movie-item button {
+    margin-left: 8px;
+    padding: 8px 14px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    color: #fff;
+    font-weight: 500;
+}
+
+.edit-btn {
+    background: blue;
+}
+
+.edit-btn:hover {
+    background: dodgerblue;
+}
+
+.delete-btn {
+    background: red;
+}
+
+.delete-btn:hover {
+    background: #e0344c;
+}
+
+@media (max-width: 450px) {
+    form, #search-input, #movie-list {
+        width: 95%;
+    }
+}
